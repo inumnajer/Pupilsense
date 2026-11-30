@@ -1,0 +1,6 @@
+{
+  "name": "PupilSense",
+  "description": "Academic Decision Support System for Elementary and Integrated SPED Learning-Gap Detection and Intervention Monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
